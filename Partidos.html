@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Madrid: Historia y Polémicas</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        :root {
+            --madrid-blue: #004494;
+            --madrid-gold: #FEBE10;
+            --white: #ffffff;
+            --dark: #1a1a1a;
+            --gray: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: var(--gray);
+            color: var(--dark);
+        }
+
+        header {
+            background-color: var(--madrid-blue);
+            color: var(--white);
+            padding: 2.5rem 0;
+            text-align: center;
+            border-bottom: 5px solid var(--madrid-gold);
+        }
+
+        
+        nav {
+            background: var(--dark);
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1); 
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: black;
+            box-shadow: 0 4px 15px rgba(255,255,255,0.2);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background: var(--white);
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: var(--madrid-blue);
+            border-left: 6px solid var(--madrid-gold);
+            padding-left: 15px;
+            margin-top: 40px;
+        }
+
+        
+        .match-box {
+            border: 1px solid #ddd;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            background-color: #fff;
+            transition: all 0.4s ease; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        
+        .match-box:hover {
+            transform: translateY(-5px) scale(1.02);
+            border-color: var(--madrid-gold);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .date {
+            font-weight: bold;
+            color: var(--madrid-blue);
+            display: block;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+
+        
+        .btn-analisis {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 28px;
+            background-color: var(--madrid-blue);
+            color: white;
+            font-weight: bold;
+            border: 2px solid var(--madrid-blue);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-analisis:hover {
+            background-color: white;
+            color: black;
+            border-color: #ddd;
+            transform: scale(1.05);
+        }
+
+        /* --- CONTENIDO DE ANÁLISIS --- */
+        .analisis-content {
+            display: none;
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-right: 5px solid var(--madrid-gold);
+            animation: slideIn 0.5s ease;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-10px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .btn-regresar {
+            display: inline-block;
+            margin-top: 15px;
+            color: var(--madrid-blue);
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .btn-regresar:hover {
+            color: var(--madrid-gold);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: var(--dark);
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img class="img" src="https://1000marcas.net/wp-content/uploads/2020/01/logo-Real-Madrid.png" alt="imagen no encontrada" width="100px">
+    <h1>REAL MADRID</h1>
+    <p>Crónica técnica de los encuentros más discutidos</p>
+</header>
+
+<nav>
+    <a href="Inicio.html">Inicio</a>
+    <a href="partidos.html">Partidos Históricos</a>
+    <a href="jugadores.html">Jugadores Polémicos</a>
+    <a href="resumen.html">Resumen General</a>
+</nav>
+
+<div class="container">
+    <h2>Encuentros que Marcaron la Controversia</h2>
+
+    <div class="match-box" id="m1">
+        <div class="original-text">
+            <span class="date">13 de JUNIO de 1943</span>
+            <h3>El 11-1 contra el FC Barcelona</h3>
+            <p><strong>Contexto:</strong> Tras un 3-0 en la ida, el Madrid remontó con un histórico 11-1. El encuentro estuvo marcado por denuncias de intimidación ambiental y política. El guardameta Luis Miró se vio imposibilitado de defender su área debido a la presión extrema del público.</p>
+            <button class="btn-analisis" onclick="toggleView('m1', true)">Ver Análisis Técnico</button>
+        </div>
+        
+        <div class="analisis-content">
+            <h3>Análisis del Resultado</h3>
+            <p>Desde una perspectiva táctica, el Barcelona sufrió un colapso defensivo total originado por la ruptura de la concentración. No hubo sistema de coberturas capaz de contener los ataques constantes ante un equipo que no pudo realizar su calentamiento con normalidad.</p>
+            <span class="btn-regresar" onclick="toggleView('m1', false)">← Regresar al contexto original</span>
+        </div>
+    </div>
+
+    <div class="match-box" id="m2">
+        <div class="original-text">
+            <span class="date">6 de JUNIO de 1970</span>
+            <h3>El Penalty de Guruceta</h3>
+            <p><strong>Contexto:</strong> En una eliminatoria de Copa, Guruceta señaló como penalti una falta de Rifé sobre Velázquez cometida claramente a dos metros de distancia de la línea del área. El fallo arbitral es recordado como el más grave de la época.</p>
+            <button class="btn-analisis" onclick="toggleView('m2', true)">Ver Análisis Técnico</button>
+        </div>
+
+        <div class="analisis-content">
+            <h3>Análisis de la Jugada</h3>
+            <p>El error técnico reside en la diagonal del árbitro; al estar lejos de la jugada, la proyección visual del contacto engañó su juicio. Fue una infracción de tiro libre directo que, al transformarse en penalti, desvirtuó el planteamiento defensivo blaugrana.</p>
+            <span class="btn-regresar" onclick="toggleView('m2', false)">← Regresar al contexto original</span>
+        </div>
+    </div>
+
+    <div class="match-box" id="m3">
+        <div class="original-text">
+            <span class="date">28 de MAYO de 2016</span>
+            <h3>Final Champions: Real Madrid vs. Atlético</h3>
+            <p><strong>Contexto:</strong> Sergio Ramos abrió el marcador en la final de Milán en una posición de fuera de juego que los jueces de línea no detectaron. El título se decidió finalmente en la tanda de penaltis tras el 1-1 reglamentario.</p>
+            <button class="btn-analisis" onclick="toggleView('m3', true)">Ver Análisis Técnico</button>
+        </div>
+
+        <div class="analisis-content">
+            <h3>Análisis de Posición</h3>
+            <p>La toma lateral confirma que el torso de Ramos estaba adelantado respecto a la rodilla de Savic. En la era pre-VAR, estas jugadas de "centímetros" solían favorecer al atacante, permitiendo al Madrid gestionar el ritmo del partido con ventaja desde el minuto 15.</p>
+            <span class="btn-regresar" onclick="toggleView('m3', false)">← Regresar al contexto original</span>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Historia Polémica del Real Madrid - Información Deportiva Contrastada</p>
+</footer>
+
+<script>
+    function toggleView(containerId, showAnalisis) {
+        const container = document.getElementById(containerId);
+        const original = container.querySelector('.original-text');
+        const analisis = container.querySelector('.analisis-content');
+
+        if (showAnalisis) {
+            original.style.display = 'none';
+            analisis.style.display = 'block';
+        } else {
+            original.style.display = 'block';
+            analisis.style.display = 'none';
+        }
+    }
+</script>
+
+</body>
+</html>

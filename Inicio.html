@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Madrid: Historia y Polémicas</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+
+        :root {
+            --madrid-blue: #004494;
+            --madrid-gold: #FEBE10;
+            --white: #ffffff;
+            --dark: #1a1a1a;
+            --gray: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: var(--gray);
+            color: var(--dark);
+        }
+
+        header {
+            background-color: var(--madrid-blue);
+            color: var(--white);
+            padding: 2rem 0;
+            text-align: center;
+            border-bottom: 5px solid var(--madrid-gold);
+        }
+
+        nav {
+            background: var(--dark);
+            color: white;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background: var(--white);
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--madrid-blue);
+            border-left: 5px solid var(--madrid-gold);
+            padding-left: 10px;
+            margin-top: 40px;
+        }
+        
+        .match-box {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+
+        .match-box:hover {
+            transform: scale(1.01);
+            border-color: var(--madrid-gold);
+        }
+
+        .date {
+            font-weight: bold;
+            color: #666;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .player-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .player-card {
+            background: var(--madrid-blue);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .player-card h3 {
+            margin-top: 0;
+            color: var(--madrid-gold);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--madrid-blue);
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: var(--dark);
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img class="img" src="https://1000marcas.net/wp-content/uploads/2020/01/logo-Real-Madrid.png" alt="imagen no encontrada" width="100px">
+    <h1>REAL MADRID: Historia y Polémicas</h1>
+    <p>La historia se escribe con títulos, pero las leyendas se alimentan del debate. Explora los momentos que marcaron la identidad del club más polémico y exitoso del mundo.</p>
+</header>
+
+<nav>
+    <a href="Inicio.html">Inicio</a>
+    <a href="partidos.html">Partidos Históricos</a>
+    <a href="jugadores.html">Jugadores Polémicos</a>
+    <a href="resumen.html">Resumen General</a>
+</nav>
+
+<div class="container">
+    
+        <h2>Real Madrid: Entre la Gloria y la Controversia</h2>
+        <p>Bienvenido al archivo definitivo sobre el lado más discutido de la historia del Real Madrid.</p>
+
+        <p>El Real Madrid no solo es el club más laureado del siglo XX, sino también una institución cuya trayectoria está marcada por episodios que han dividido al mundo del fútbol. Esta página nace con el objetivo de documentar, de manera objetiva y rigurosa, aquellos momentos donde el balón dejó de ser el único protagonista para dar paso a la polémica.</p> 
+        <p>Aquí no encontrarás rumores de pasillo ni detalles sobre la vida privada de los futbolistas. Nos enfocamos exclusivamente en el terreno de juego: decisiones arbitrales que cambiaron el destino de una final, partidos disputados bajo climas de hostilidad extrema y acciones de jugadores que, para bien o para mal, alteraron el curso de la historia deportiva.</p>
+
+        <h2>¿Qué encontrarás en este sitio?</h2>
+
+        <div class="match-box">
+            <h3><strong>Análisis de Partidos Históricos</strong></h3>
+            <p>>Un recorrido desde la tensa semifinal de 1943 hasta los errores admitidos por colegiados en finales de la Champions League moderna.</p>
+        </div>
+        <div class="match-box">
+            <h3><strong>Protagonistas del Conflicto</strong></h3>
+            <p>>Perfiles de los jugadores que estuvieron en el centro de la acción, analizando sus jugadas y el impacto que tuvieron en el resultado final.</p>
+        </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Historia Polémica del Real Madrid - Información Deportiva Contrastada</p>
+</footer>
+
+</body>
+</html>
